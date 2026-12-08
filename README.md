@@ -1,0 +1,2 @@
+# StudentManagementSystem
+about student details
